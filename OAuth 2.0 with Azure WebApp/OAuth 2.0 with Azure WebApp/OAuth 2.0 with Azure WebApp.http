@@ -1,0 +1,6 @@
+@OAuth_2._0_with_Azure_WebApp_HostAddress = http://localhost:5173
+
+GET {{OAuth_2._0_with_Azure_WebApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

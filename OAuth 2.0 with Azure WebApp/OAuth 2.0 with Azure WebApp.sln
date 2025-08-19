@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OAuth 2.0 with Azure WebApp", "OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp.csproj", "{61A2AB91-5952-4B20-9149-928CC9469AA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61A2AB91-5952-4B20-9149-928CC9469AA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61A2AB91-5952-4B20-9149-928CC9469AA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61A2AB91-5952-4B20-9149-928CC9469AA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61A2AB91-5952-4B20-9149-928CC9469AA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70136549-7775-406F-9EC0-F79931AD8330}
+	EndGlobalSection
+EndGlobal

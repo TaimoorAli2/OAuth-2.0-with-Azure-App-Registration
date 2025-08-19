@@ -1,0 +1,72 @@
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\appsettings.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.staticwebassets.endpoints.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.exe
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.deps.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.runtimeconfig.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\OAuth 2.0 with Azure WebApp.pdb
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\System.Web.Cors.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.Cors.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.Security.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.Security.Jwt.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Owin.Security.OAuth.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Owin.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.csproj.AssemblyReference.cache
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.AssemblyInfoInputs.cache
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.AssemblyInfo.cs
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.csproj.CoreCompileInputs.cache
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\scopedcss\bundle\OAuth 2.0 with Azure WebApp.styles.css
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets\msbuild.OAuth 2.0 with Azure WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets\msbuild.OAuth 2.0 with Azure WebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets\msbuild.build.OAuth 2.0 with Azure WebApp.props
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.OAuth 2.0 with Azure WebApp.props
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.OAuth 2.0 with Azure WebApp.props
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2..E7149AAC.Up2Date
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\refint\OAuth 2.0 with Azure WebApp.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.pdb
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\OAuth 2.0 with Azure WebApp.genruntimeconfig.cache
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\obj\Debug\net9.0\ref\OAuth 2.0 with Azure WebApp.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Azure.Security.KeyVault.Certificates.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Azure.Security.KeyVault.Secrets.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Abstractions.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.Certificate.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.Certificateless.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.Diagnostics.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.TokenAcquisition.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.Identity.Web.TokenCache.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.LoggingExtensions.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\Microsoft.IdentityModel.Validators.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\TaimoorAli\source\repos\OAuth 2.0 with Azure WebApp\OAuth 2.0 with Azure WebApp\bin\Debug\net9.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll

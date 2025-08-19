@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "74neaBzZTGHcOMVMEqGTVtHRUeB0gN2VD6czs626Dl0=",
+  "Source": "OAuth 2.0 with Azure WebApp",
+  "BasePath": "_content/OAuth 2.0 with Azure WebApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

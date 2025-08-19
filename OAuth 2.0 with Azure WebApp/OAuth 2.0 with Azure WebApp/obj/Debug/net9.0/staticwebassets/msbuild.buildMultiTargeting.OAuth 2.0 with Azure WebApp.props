@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\OAuth 2.0 with Azure WebApp.props" />
+</Project>
